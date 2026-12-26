@@ -1,0 +1,12 @@
+# Sanal ortamlar (requirements.txt ile yeniden kurulur)
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Gizli bilgiler
+.env
+.streamlit/secrets.toml
+kaggle.json
